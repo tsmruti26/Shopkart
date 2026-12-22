@@ -1,0 +1,64 @@
+.shop-footer {
+  background: #edf2ef;
+  color: #172a35;
+}
+
+.shop-footer-inner {
+  width: min(100% - 48px, 1200px);
+  min-height: 180px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: center;
+  align-items: start;
+  gap: 26px 40px;
+  margin: 0 auto;
+  padding: 34px 0;
+}
+
+.footer-brand .shopkart-wordmark {
+  display: inline-block;
+  font-size: 24px;
+}
+
+.footer-brand p,
+.footer-note {
+  margin: 10px 0 0;
+  color: #52616a;
+  font-size: 13px;
+}
+
+.shop-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+}
+
+.shop-footer nav a {
+  color: #344b53;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.shop-footer nav a:hover {
+  color: #075f5a;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-note {
+  grid-column: 1 / -1;
+  margin-top: 0;
+  font-size: 12px;
+}
+
+@media (max-width: 760px) {
+  .shop-footer-inner {
+    width: min(100% - 32px, 600px);
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .footer-note {
+    grid-column: auto;
+  }
+}

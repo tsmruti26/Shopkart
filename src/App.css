@@ -1,0 +1,42 @@
+#root {
+  min-height: 100vh;
+}
+
+.shop-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+}
+
+.not-found {
+  width: min(100% - 48px, 1200px);
+  min-height: 60vh;
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 16px;
+  margin-inline: auto;
+}
+
+.not-found h1 {
+  margin: 0;
+  color: #172a35;
+  font-size: clamp(28px, 4vw, 42px);
+  letter-spacing: -0.04em;
+}
+
+.not-found a {
+  color: #075f5a;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+@media (max-width: 760px) {
+  .not-found {
+    width: min(100% - 32px, 600px);
+  }
+}

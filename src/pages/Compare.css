@@ -1,0 +1,254 @@
+.compare-page {
+  width: min(100% - 48px, 1000px);
+  min-height: 65vh;
+  margin: 0 auto;
+  padding: 48px 0 84px;
+  color: #172a35;
+}
+
+.compare-heading h1 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.compare-heading p {
+  margin: 12px 0 0;
+  color: #52616a;
+  font-size: 15px;
+}
+
+.compare-form {
+  max-width: 680px;
+  margin-top: 32px;
+}
+
+.compare-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.compare-search-row {
+  display: flex;
+  gap: 10px;
+}
+
+.compare-search-row input {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 0 12px;
+  border: 1px solid #cbd9d5;
+  border-radius: 0;
+  background: #fff;
+  color: #172a35;
+  font: inherit;
+}
+
+.compare-search-row button {
+  min-height: 46px;
+  flex: none;
+  padding: 0 18px;
+  border: 0;
+  background: #087f78;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.compare-search-row button:hover {
+  background: #066a64;
+}
+
+.compare-error {
+  margin: 8px 0 0;
+  color: #a12e2e;
+  font-size: 13px;
+}
+
+.compare-results {
+  margin-top: 42px;
+}
+
+.compare-results-heading h2 {
+  margin: 0;
+  font-size: clamp(22px, 3vw, 28px);
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+.compare-results-heading p,
+.compare-disclaimer,
+.compare-prompt {
+  color: #52616a;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.compare-results-heading p {
+  margin: 8px 0 18px;
+}
+
+.compare-shopkart {
+  margin-bottom: 28px;
+}
+
+.compare-shopkart > h3 {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+
+.compare-shopkart-item {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 14px;
+  background: #edf2ef;
+}
+
+.compare-shopkart-item + .compare-shopkart-item {
+  margin-top: 8px;
+}
+
+.compare-shopkart-item img {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  object-fit: cover;
+}
+
+.compare-shopkart-details {
+  flex: 1;
+}
+
+.compare-shopkart-details h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.compare-shopkart-details p {
+  margin: 5px 0 0;
+  color: #52616a;
+  font-size: 12px;
+}
+
+.compare-shopkart-item > strong {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.compare-shopkart-item > a {
+  flex: none;
+  color: #075f5a;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.compare-shopkart-item > a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.compare-store-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.compare-store-list li {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px;
+  background: #edf2ef;
+}
+
+.compare-store-list h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.compare-store-list li p {
+  margin: 5px 0 0;
+  color: #52616a;
+  font-size: 12px;
+}
+
+.compare-store-list a {
+  flex: none;
+  color: #075f5a;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.compare-store-list a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.compare-disclaimer {
+  margin: 16px 0 0;
+  font-size: 12px;
+}
+
+.compare-prompt {
+  margin: 22px 0 0;
+}
+
+.compare-back-link {
+  display: inline-block;
+  margin-top: 28px;
+  color: #075f5a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .compare-page {
+    width: min(100% - 32px, 600px);
+    padding-top: 32px;
+  }
+
+  .compare-store-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .compare-search-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .compare-shopkart-item {
+    align-items: start;
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+  }
+
+  .compare-shopkart-item img {
+    width: 56px;
+    height: 56px;
+    grid-row: span 3;
+  }
+
+  .compare-shopkart-item > strong,
+  .compare-shopkart-item > a {
+    grid-column: 2;
+  }
+}
