@@ -1,26 +1,63 @@
-# Shopkart
+# 🛒 Shopkart
 
-A React and Vite storefront demo with a searchable product catalog, shopping bag, and retailer search links for comparing listings.
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Type](https://img.shields.io/badge/Project-Storefront%20Demo-orange)
 
-## Features
+Shopkart is a storefront demo built with React and Vite. You can explore a searchable product catalog, fill a shopping bag, and follow search links to compare listings on other retailers' websites.
 
-- Browse, search, filter, and sort products.
-- Select item quantities and add them to the shopping bag.
-- Search for a product on Amazon India, Flipkart, Myntra, Croma, Reliance Digital, Nykaa, and Tira.
-- See matching Shopkart catalog products and their prices alongside retailer search links.
+## ✨ Features
 
-Retailer searches open on their respective websites. Shopkart does not fetch or verify external prices, availability, or delivery details.
+| Feature | What you can do |
+| --- | --- |
+| 🔍 Product catalog | Browse, search, filter and sort products |
+| 🛍️ Shopping bag | Choose a quantity and add items to your bag |
+| 🔗 Retailer search | Search for a product on seven retailers' websites |
+| 🏷️ Catalog matches | See matching Shopkart products and prices next to the retailer links |
 
-## Getting started
+## 🧭 How it works
 
-```sh
-npm install
-npm run dev
+```mermaid
+flowchart TD
+    A([Open Shopkart]) --> B["Browse, search, filter or sort"]
+    B --> C[Pick a product]
+    C --> D[Select quantity]
+    D --> E[(Shopping bag)]
+
+    A --> F[Search for a product to compare]
+    F --> G["Matching Shopkart products and prices"]
+    F --> H["Retailer search links"]
+    H --> I([Retailer's website])
 ```
 
-## Checks
+## 🏬 Supported retailers
 
-```sh
-npm run lint
-npm run build
+```mermaid
+flowchart LR
+    S{{Your product search}}
+    S --> A[Amazon India]
+    S --> F[Flipkart]
+    S --> M[Myntra]
+    S --> C[Croma]
+    S --> R[Reliance Digital]
+    S --> N[Nykaa]
+    S --> T[Tira]
+```
+
+> **Note:** Retailer searches open on the retailers' own websites. Shopkart does not fetch or verify their prices, availability or delivery details.
+
+## 🚀 Getting started
+
+```bash
+npm install    # install dependencies
+npm run dev    # start the development server
+```
+
+Open the local URL shown in your terminal to view the app.
+
+## ✅ Checks
+
+```bash
+npm run lint   # catch code issues
+npm run build  # confirm the production build compiles
 ```
